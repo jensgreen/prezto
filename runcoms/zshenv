@@ -54,7 +54,12 @@ export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
 export HOMEBREW_NO_INSTALL_UPGRADE=1
 
 # fzf
-export FZF_CTRL_R_OPTS="--no-sort --preview 'echo {}' --preview-window down:3:hidden:wrap --bind '?:toggle-preview'"
+export FZF_CTRL_R_OPTS="--scheme=history
+--preview 'echo {}'
+--preview-window down:3:hidden:wrap
+--bind '?:toggle-preview'
+--color header:italic
+--header '^R: sort by time/relevance / ?: preview'"
 
 # pure prompt
 export PURE_GIT_PULL=0
