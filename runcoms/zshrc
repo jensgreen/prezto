@@ -23,6 +23,11 @@ fi
 # https://github.com/robbyrussell/oh-my-zsh/issues/449
 unsetopt nomatch
 
+# Try case-sensitive completion first, falling back to prezto's
+# case-insensitive, partial-word and substring matchers only if nothing
+# matches. E.g. 'git diff ori<TAB>' completes 'origin' rather than 'ORIG_HEAD'.
+zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
+
 # http://stackoverflow.com/q/14348995
 if [ -n "$PS1" ]; then
     # This shell is interactive
