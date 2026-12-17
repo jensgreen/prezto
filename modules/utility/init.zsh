@@ -117,7 +117,6 @@ fi
 
 alias l='ls -1A'         # Lists in one column, hidden files.
 alias ll='ls -lh'        # Lists human readable sizes.
-alias sl='ls'            # Correction for common spelling error.
 
 if [[ ${(@M)${(f)_ls_version}:#*GNU *} ]]; then
   alias lx='ll -XB'      # Lists sorted by extension (GNU only).
